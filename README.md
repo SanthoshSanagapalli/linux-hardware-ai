@@ -84,7 +84,7 @@ The project includes tools for retrieving:
 ### 1. Clone the repository
 
 ```bash
-git clone <your-github-repository-url>
+git clone https://github.com/SanthoshSanagapalli/linux-hardware-ai/edit/main/README.md
 cd linux-hardware-ai
 ```
 
